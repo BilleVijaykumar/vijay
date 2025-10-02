@@ -4,6 +4,8 @@
   "description": "Shema MERN Stack Ecommerce application",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -17,3 +19,4 @@
   },
   "homepage": "https://github.com/Bereky/shema-mern-ecommerce#readme"
 }
+
